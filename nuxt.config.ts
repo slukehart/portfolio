@@ -1,7 +1,7 @@
 const siteUrl = 'https://slukehart.github.io/portfolio'
 const siteTitle = 'Spencer Lukehart'
 const siteDescription =
-  'Spencer Lukehart — senior full-stack software engineer. Full-stack product engineering and AI: production LLM agents, code knowledge graphs, and generative UI.'
+  'Spencer Lukehart — senior software engineer who designs and builds client-facing applications that solve real-world problems. Turns vague requests into production software: LLM agents that diagnose errors across the tools a team already uses, multi-tenant apps that give each customer their own data, and faster, more reliable performance.'
 
 export default defineNuxtConfig({
   compatibilityDate: '2026-07-21',
